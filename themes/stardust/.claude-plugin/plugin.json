@@ -1,0 +1,9 @@
+{
+  "name": "stardust",
+  "version": "0.1.0",
+  "description": "A desktop theme: a slow, drifting starfield; your pointer leaves a soft trail of sparkles that fades away",
+  "author": { "name": "rasu1654" },
+  "license": "MIT",
+  "homepage": "https://github.com/rasu1654/mod-themes",
+  "keywords": ["theme", "backdrop", "desktop"]
+}
