@@ -1,0 +1,15 @@
+{
+  "name": "aurora",
+  "version": "0.1.0",
+  "description": "A desktop theme: northern lights over a snowy valley and frozen lake; they shimmer slowly and glow brighter near your pointer",
+  "author": {
+    "name": "rasu1654"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/rasu1654/mod-themes",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "desktop"
+  ]
+}
