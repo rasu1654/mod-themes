@@ -1,0 +1,9 @@
+{
+  "name": "binary-field",
+  "version": "0.2.0",
+  "description": "A desktop theme: a quiet field of 0s and 1s behind the conversation that softly brightens and drifts near your pointer",
+  "author": { "name": "rasu1654" },
+  "license": "MIT",
+  "homepage": "https://github.com/rasu1654/mod-themes",
+  "keywords": ["theme", "backdrop", "desktop"]
+}
