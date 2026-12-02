@@ -1,0 +1,34 @@
+{
+  "name": "mod-themes",
+  "owner": {
+    "name": "rasu1654"
+  },
+  "description": "Desktop themes for Claude Code: calm moving backgrounds with matching light and dark colours",
+  "plugins": [
+    {
+      "name": "binary-field",
+      "source": "./themes/binary-field",
+      "description": "A quiet field of 0s and 1s that softly brightens and drifts near your pointer"
+    },
+    {
+      "name": "rain-on-glass",
+      "source": "./themes/rain-on-glass",
+      "description": "A misty window with drops sliding down now and then; your pointer gently clears the mist"
+    },
+    {
+      "name": "stardust",
+      "source": "./themes/stardust",
+      "description": "A slow, drifting starfield; your pointer leaves a soft trail of sparkles that fades away"
+    },
+    {
+      "name": "aurora",
+      "source": "./themes/aurora",
+      "description": "Northern lights over a snowy valley and frozen lake; they shimmer slowly and glow brighter near your pointer"
+    },
+    {
+      "name": "koi-pond",
+      "source": "./themes/koi-pond",
+      "description": "Koi glide slowly through a dark lotus pond; moving your pointer sends soft ripples through the water"
+    }
+  ]
+}
